@@ -1,0 +1,1 @@
+Prior-posterior estimation is performed by conditioning a likelihood structure on a single prior distribution which implements Conditional<Factor>, and then calling the .fit() method on the likelihood. If successful, the retrieved distribution will have its parameters updated by accounting for the sufficient statistic of the data sample.
