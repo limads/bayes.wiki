@@ -1,0 +1,1 @@
+Sampling-based inference will be offered via the Metropolis-Hastings sampler.
