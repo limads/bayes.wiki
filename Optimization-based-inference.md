@@ -1,0 +1,3 @@
+Optimization-based inference iteratively adjusts the parameters of each node in a probabilistic graph by holding all other nodes at their current best estimates. This generates a posterior approximation that accounts for the within-factor covariance and variance, but not for the between-factor covariance (in essence, it approximates the posterior by a diagonal or block-diagonal multivariate normal). Such approximation can be used directly when only a posterior summary is desired, or there is only a single conditioning factor (with scale fixed at its maximum likelihood estimate).
+
+For full probabilistic inference, see Sampling-based inference.
