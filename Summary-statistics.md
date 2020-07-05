@@ -1,1 +1,3 @@
 Very often, all that is required from a problem is the calculation of a maximum likelihood (ML) estimate. Such estimates are implemented as auxiliary methods of the distribution structures.
+
+Distributions which can have a linear scale and shift (Normal and MultiNormal) can calculate such ML estimates also conditional on those relative scales and shifts, which correspond to simple linear and multivariate regression.
