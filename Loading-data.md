@@ -5,17 +5,17 @@
 Data coming from a tabular data source such as CSV files or relational databases can promptly be loaded by converting into `bayes::data::Table`:
 
 ```rust
-# Loading from CSV-formatted standard input (stdin):
+// Loading from CSV-formatted standard input (stdin):
 let tbl = Table::load(env::stdin());
 
-# Loading from CSV-formatted file:
+// Loading from CSV-formatted file:
 let tbl = Table::load(File::open("data.csv")?);
 
-# Loading from a Sqlite database:
+// Loading from a Sqlite database:
 let rows = conn.query("select * from data;");
 let tbl : Table = rows.try_into()?;
 
-# Loading from a PostgreSQL database:
+// Loading from a PostgreSQL database:
 let rows : Vec<Row> = conn.query("select * from data;")?;
 let tbl : Table = rows.try_into()?;
 ```
